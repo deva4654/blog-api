@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Blog Feed</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body { font-family: Arial; margin: 20px; }
+    header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+    .blog { border: 1px solid #ddd; padding: 15px; margin: 10px 0; border-radius: 8px; }
+    .post-header { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+    .post-actions { display: flex; gap: 10px; font-size: 14px; color: #666; }
+    .like-btn { background: none; border: none; cursor: pointer; font-size: 16px; }
+    .liked { color: #e0245e; }
+    button { padding: 5px 10px; cursor: pointer; }
+    a { text-decoration: none; color: #007bff; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>📝 Blog Feed</h1>
+    <div>
+      <span id="user"></span>
+      <a href="create.html"><button>Create Post</button></a>
+      <a href="profile.html"><button>Profile</button></a>
+      <button onclick="logout()">Logout</button>
+    </div>
+  </header>
+
+  <div id="blogs"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
